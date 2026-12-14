@@ -1,0 +1,18 @@
+Git init For :git init. Turn your current local folder into a new Git repository.
+Git Status : git status. Check which files have been modified, staged, or untracked.
+Git Add . : git add [file]. Stage a specific file for a commit (use git add . to stage all changed files).
+Git Commit -M: git commit -m "[message]". Save your staged changes with a short description
+Git Push  : git push origin [branch]. Upload your local commits to the remote repository.
+
+
+echo "# Tops_Task-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Shubham071205/Tops_Task-.git
+git push -u origin main
+
+git remote add origin https://github.com/Shubham071205/Tops_Task-.git
+git branch -M main
+git push -u origin main

@@ -1,0 +1,72 @@
+
+Session 1 - Welcome to the IT WorldExplain careers in IT (developer, tester, designer, data analyst, AI engineer).
+Discuss product vs service companies; real-world examples (Google, Zoho, TCS).
+Overview of how teams collaborate using GitHub, Slack, Jira.
+Trainer Demo: Show an open-source GitHub project (e.g., “Awesome-Java”) and walk through contributors’ roles.
+AI Tool Tip: Ask ChatGPT to list top emerging tech jobs (to discuss in class).
+
+Answer : 
+ 
+1> Welcome to the IT WorldExplain careers in IT (developer, tester, designer, data analyst, AI engineer).
+A> SDLC ( Software Development Life Cycle ) 
+1. "Requirement Getharing "
+2. Planning 
+3. Design 
+4. Development 
+5. Testing 
+6. Deployment & Live 
+7. Maintenance 
+
+2> careers in IT (developer, tester, designer, data analyst, AI engineer).
+A> Who is a Software Developer?
+
+A software developer is a person who creates websites, mobile applications, computer programs and software systems using programming languages.
+
+       >Main responsibilities:
+- Write and maintain code.
+- Develop websites and applications.
+- Fix programming errors (bugs).
+- Create new software features.
+- Work with databases and APIs.
+
+      > Required skills:
+- Python, Java, JavaScript, C++
+- HTML and CSS
+- SQL and databases
+- Problem-solving and logical thinking
+- Git and GitHub
+
+      > Different job roles:
+- Python Developer
+- Full Stack Developer
+- Frontend Developer
+- Backend Developer
+- Java Developer
+- Mobile App Developer
+
+Example companies: Google, Microsoft, Zoho, TCS.
+
+* Q. 2 > Who is a Software Tester?
+
+A software tester checks websites, applications and software to make sure everything works correctly and identifies errors before customers use them.
+
+> Main responsibilities:
+- Test software functionality.
+- Identify bugs and errors.
+- Check login, registration and payment systems.
+- Prepare testing reports.
+- Verify that developers have fixed bugs.
+> Required skills:
+- Manual Testing
+- Automation Testing
+- Selenium
+- Postman
+- SQL
+- Jira
+> Different job roles:
+- Manual Tester
+- Automation Tester
+- QA Engineer
+- Software Test Engineer
+- Performance Tester
+Example: When you log in to an online shopping website, a tester checks whether login works correctly with valid and invalid passwords.
