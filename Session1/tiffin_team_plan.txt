@@ -1,0 +1,46 @@
+cat > tiffin_team_plan.txt <<'EOF'
+Tiffin App Name: TiffinTrack - Smart Meal Booking
+
+Team Tasks
+
+Developer: Build a meal booking page where customers select their daily tiffin.
+Developer: Integrate a delivery slot selection feature for morning and evening orders.
+
+Tester: Verify that customers cannot book unavailable tiffin delivery slots.
+Tester: Simulate multiple orders to check accurate meal booking confirmation.
+
+Designer: Sketch a simple menu screen displaying vegetarian and non-vegetarian tiffins.
+Designer: Arrange the checkout page with clear meal prices and delivery details.
+
+Data Analyst: Measure weekly demand for different tiffin meals.
+Data Analyst: Compare customer preferences for lunch and dinner subscriptions.
+
+AI Engineer: Recommend daily tiffin meals based on customer food preferences.
+AI Engineer: Predict the quantity of meals required for the next day's orders.
+
+Emerging jobs
+
+1. Agentic AI Engineer: Develops AI agents that automate business workflows.
+2. Generative AI Engineer: Builds applications using generative AI and large language models.
+3. AI/ML Engineer: Develops machine learning models for intelligent applications.
+4. Data Engineer: Builds data pipelines and manages large datasets.
+5. AI Security Specialist: Protects AI applications against security threats.
+
+Sixth Team Member
+
+AI Security Specialist: Protect customer information and secure online tiffin payments.
+
+Company Comparison
+
+| Factor | Zoho (product company) | TCS (service company) | Your tiffin app |
+|------------------------|-----------------------------|-----------------------------|-----------------------------|
+| Who pays them | Businesses buying Zoho products | Clients hiring TCS services | Customers ordering tiffins |
+| What they sell or deliver | Business software products | IT solutions and consulting | Fresh meals and delivery |
+| A typical work item | Develop a CRM feature | Build software for a client | Add a Sunday special menu |
+
+Team tools
+
+GitHub: Commit the code changes for the Sunday special menu feature.
+Slack: Discuss the Sunday special menu design with team members.
+Jira: Track the development progress of the Sunday special menu feature.
+EOF
