@@ -1,0 +1,68 @@
+# SESSION 2 – NETWORKING BASICS
+
+## 1. DNS Lookup (nslookup)
+
+### 1. www.github.com
+Command: `nslookup www.github.com`
+
+Paste your actual nslookup output here.
+
+### 2. www.wikipedia.org
+Command: `nslookup www.wikipedia.org`
+
+Paste your actual nslookup output here.
+
+### 3. www.amazon.in
+Command: `nslookup www.amazon.in`
+
+Paste your actual nslookup output here.
+
+### 4. www.microsoft.com
+Command: `nslookup www.microsoft.com`
+
+Paste your actual nslookup output here.
+
+### 5. www.python.org
+Command: `nslookup www.python.org`
+
+Paste your actual nslookup output here.
+
+Label every returned address as IPv4 or IPv6.
+
+---
+
+## 2. DNS Hierarchy
+
+1. www.github.com: . → .com → github.com → www.github.com
+2. www.wikipedia.org: . → .org → wikipedia.org → www.wikipedia.org
+3. www.amazon.in: . → .in → amazon.in → www.amazon.in
+4. www.microsoft.com: . → .com → microsoft.com → www.microsoft.com
+5. www.python.org: . → .org → python.org → www.python.org
+
+---
+
+## 3. Network Requests
+
+Website: https://example.com
+
+Open Developer Tools (F12), select Network, reload the website, and record actual requests.
+
+| Request Name | Method | Status | Type |
+|---|---|---|---|
+| Record actual request | GET | 200 | document |
+| Made-up page URL | GET | 404 | document |
+| Record another request | GET | Record actual status | Record actual type |
+
+---
+
+## 4. Tiffin Network Map
+
+| Activity | Protocol | Status Code |
+|---|---|---|
+| Open menu page | HTTPS | 200 |
+| Open a deleted meal page | HTTP | 404 |
+| Place an order while the server crashes | HTTPS | 500 |
+| Send the confirmation email | SMTP | none |
+| Upload meal photos | FTP | none |
+
+Note: The status codes in this table represent the assignment's scenarios.
