@@ -1,68 +1,91 @@
-# SESSION 2 – NETWORKING BASICS
+NETWORK LOG
+==========
 
-## 1. DNS Lookup (nslookup)
+Task 1: NSLOOKUP OUTPUT FOR FIVE DOMAINS
+---------------------------------------
 
-### 1. www.github.com
-Command: `nslookup www.github.com`
+Note: Paste the actual output copied from Command Prompt/Terminal after running
+`nslookup <domain>`. Add the address type after every returned address:
+IPv4 for dotted-number addresses and IPv6 for colon-separated addresses.
 
-Paste your actual nslookup output here.
+1. www.wikipedia.org
+   [Paste nslookup output here; label every address IPv4 or IPv6.]
 
-### 2. www.wikipedia.org
-Command: `nslookup www.wikipedia.org`
+2. github.com
+   [Paste nslookup output here; label every address IPv4 or IPv6.]
 
-Paste your actual nslookup output here.
+3. www.in.org
+   [Paste nslookup output here; label every address IPv4 or IPv6.]
 
-### 3. www.amazon.in
-Command: `nslookup www.amazon.in`
+4. python.org
+   [Paste nslookup output here; label every address IPv4 or IPv6.]
 
-Paste your actual nslookup output here.
+5. www.mozilla.com
+   [Paste nslookup output here; label every address IPv4 or IPv6.]
 
-### 4. www.microsoft.com
-Command: `nslookup www.microsoft.com`
 
-Paste your actual nslookup output here.
+Task 2: DNS HIERARCHY
+---------------------
 
-### 5. www.python.org
-Command: `nslookup www.python.org`
+Write the hierarchy from the root dot to each complete domain name.
+Each domain must have its own line.
 
-Paste your actual nslookup output here.
+1. www.wikipedia.org
+   . -> .org -> wikipedia.org -> www.wikipedia.org
 
-Label every returned address as IPv4 or IPv6.
+2. github.com
+   . -> .com -> github.com
 
----
+3. www.in.org
+   . -> .org -> in.org -> www.in.org
 
-## 2. DNS Hierarchy
+4. python.org
+   . -> .org -> python.org
 
-1. www.github.com: . → .com → github.com → www.github.com
-2. www.wikipedia.org: . → .org → wikipedia.org → www.wikipedia.org
-3. www.amazon.in: . → .in → amazon.in → www.amazon.in
-4. www.microsoft.com: . → .com → microsoft.com → www.microsoft.com
-5. www.python.org: . → .org → python.org → www.python.org
+5. www.mozilla.com
+   . -> .com -> mozilla.com -> www.mozilla.com
 
----
 
-## 3. Network Requests
+Task 3: BROWSER NETWORK TAB
+---------------------------
 
-Website: https://example.com
+Website tested: [Enter the HTTPS website you opened]
+Browser: [Enter browser name]
 
-Open Developer Tools (F12), select Network, reload the website, and record actual requests.
+Open Developer Tools (F12) -> Network, reload the website, and record
+three actual requests. Then enter a made-up page URL while DevTools is open
+to capture a 404 response.
 
-| Request Name | Method | Status | Type |
-|---|---|---|---|
-| Record actual request | GET | 200 | document |
-| Made-up page URL | GET | 404 | document |
-| Record another request | GET | Record actual status | Record actual type |
+| No. | Request name | Method | Status | Type |
+|-----|--------------|--------|--------|------|
+| 1   | [Actual request name] | [GET/POST/etc.] | [200] | [document/script/image/etc.] |
+| 2   | [Actual request name] | [GET/POST/etc.] | [Actual status] | [Actual type] |
+| 3   | [Made-up page request] | [GET] | [404] | [document] |
 
----
 
-## 4. Tiffin Network Map
+Task 4: TIFFIN NETWORK MAP
+--------------------------
 
-| Activity | Protocol | Status Code |
-|---|---|---|
-| Open menu page | HTTPS | 200 |
-| Open a deleted meal page | HTTP | 404 |
-| Place an order while the server crashes | HTTPS | 500 |
-| Send the confirmation email | SMTP | none |
-| Upload meal photos | FTP | none |
+| No. | Tiffin activity | Protocol | Status code |
+|-----|-----------------|----------|-------------|
+| 1   | Open menu page | HTTPS | 200 |
+| 2   | Open a deleted meal page | HTTPS | 404 |
+| 3   | Place an order while the server crashes | HTTPS | 500 |
+| 4   | Send the confirmation email | SMTP | none |
+| 5   | Upload meal photos | FTP | none |
 
-Note: The status codes in this table represent the assignment's scenarios.
+
+SUBMISSION CHECKLIST
+--------------------
+
+[ ] Replace all Task 1 placeholders with real nslookup output.
+[ ] Confirm at least three domain endings are used (.com, .in, .org).
+[ ] Confirm at least two domains begin with www.
+[ ] Keep the root as a single dot (.) in every DNS hierarchy path.
+[ ] Replace Task 3 placeholders with three requests captured in DevTools.
+[ ] Confirm Task 3 includes at least one 200 and one 404.
+[ ] Confirm Task 4 uses 200, 404, and 500 exactly once each.
+[ ] Save the completed file as network_log.txt.
+
+
+
